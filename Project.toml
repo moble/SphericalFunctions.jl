@@ -34,7 +34,7 @@ SphericalFunctionsReverseDiffExt = "ReverseDiff"
 
 [compat]
 ChainRulesCore = "1"
-DoubleFloats = "1"
+DoubleFloats = "1, 2.0"
 EnzymeCore = "0.8"
 FFTW = "1.5"
 FixedSizeArrays = "1.3"
